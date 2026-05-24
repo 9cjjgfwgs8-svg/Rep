@@ -336,3 +336,146 @@ Salon Geek includes threads about specific manufacturer programs (including Well
 2. Platform artist or educator application with a manufacturer
 3. TIGI Academy creative programs
 4. Teach classes — teaching forces deeper understanding and builds authority
+
+---
+
+## TIER 2 EXPANDED: Additional Independent Educators Worth Knowing
+
+---
+
+### 16. Anh Co Tran — Curated Cutting
+
+**Platform:** anhcotran.com, Instagram (@anhcotran), YouTube  
+**Format:** In-person classes (Fundamentals, Look & Learn, Advanced Hands-On); online tutorials  
+**Best for:** Stylists wanting to master the "lived-in hair" aesthetic; dry cutting; organic, effortless movement
+
+**Signature philosophy:**
+Anh Co Tran coined "Curated Cutting" — an approach that emphasizes vertical and parallel undercut positions applied to different lengths for a dry-cut result that creates natural movement regardless of hair texture or style. His "Lived-in signature cut" works across all hair types and is executed entirely dry.
+
+**Community reception:** Widely celebrated by stylists who found traditional cutting education too rigid. His Instagram following demonstrates a client base that pays premium prices specifically for the Lived-in aesthetic. Students consistently describe his classes as "finally making sense of why some cuts move and others don't."
+
+**Course investment:** Hands-on classes are premium-priced; his online content and Instagram provide substantial free learning.
+
+---
+
+### 17. Mirella Manelli
+
+**Platform:** mirellamanelli.com, Instagram, YouTube  
+**Format:** Online courses, in-person masterclasses, extensive blog (free articles)  
+**Best for:** Advanced colorists; foiling and color placement precision; business building for stylists
+
+**Signature contributions:**
+Mirella Manelli is best known for her foil placement mastery — her detailed tutorials on creating precise, intentional foil patterns are among the most thorough available online. Her blog at mirellamanelli.com contains free professional-level articles on topics including detailed toning guides, tax deductions for stylists, color correction protocols, and business strategy. This free content rivals paid course content in quality.
+
+**Community reception:** Extremely positive from professional colorists at all experience levels. Her blend of technical precision and business pragmatism appeals to stylists who want both skill and financial success.
+
+---
+
+### 18. Shelley Gregory — Wella Color Expert Programs
+
+**Platform:** Wella Education globally  
+**Best for:** Any stylist wanting the most credentialed color education available
+
+Shelley Gregory is a former Wella Global Color Ambassador and among the most recognized educators in the Wella system. Her educational philosophy mirrors the Color Expert program curriculum: deep technical foundations, creative application, and business integration. A significant portion of positive Wella Color Expert Program testimonials specifically reference her influence on the curriculum.
+
+---
+
+## TIER 3 EXPANDED: Online and Continuing Education Resources
+
+---
+
+### 19. Hairbrained Community
+
+**Platform:** hairbrained.me  
+**Format:** Community forum, tutorials, social platform for stylists  
+**Best for:** Peer connection, inspiration, sharing work
+
+Hairbrained is a stylist-to-stylist community platform with an active forum and extensive tutorial library. Unlike BehindtheChair (which is primarily editorial and brand-driven), Hairbrained has a genuine community feel — working stylists share their actual in-salon work and get peer feedback. The forum discussions on topics like "fixing this client's box dye history" or "what formula would you use here?" provide authentic professional insight not available from manufacturer education.
+
+---
+
+### 20. CosmoProf Education and America's Beauty Show
+
+**Platform:** CosmoProf.com; America's Beauty Show (Chicago annual event)  
+**Format:** Live classes at trade shows; online learning portal  
+**Best for:** Stylists wanting to experience a wide variety of educators in one event; trend scouting
+
+Industry trade shows aggregate hundreds of educators in one venue. Key shows:
+- **America's Beauty Show (ABS):** Chicago, annual. One of the largest professional beauty events in North America. Classes from major manufacturers AND independent educators. Trend forecasting, new product launches, live demonstrations.
+- **ISSE (International Salon + Spa Expo):** Long Beach, CA, annual. Strong West Coast presence. Platform artists, brand education, hands-on classes.
+- **Cosmoprof North America:** Las Vegas, annual. Primarily wholesale/business-focused with significant education component.
+- **Premiere Orlando:** A major regional show with strong education programming.
+
+**Community opinion:** Most industry professionals who attend trade shows specifically for education recommend selecting 2–4 specific classes with specific educators rather than "walking the floor." The education classes at these events — particularly the hands-on sessions — offer the density of a multi-day course compressed into a few hours, often at lower cost than standalone manufacturer programs.
+
+---
+
+### 21. NAHA: The Complete Entry Guide
+
+NAHA (North American Hairstyling Awards) is operated by the Professional Beauty Association (PBA) and is the most prestigious hairstyling competition in North America.
+
+**Categories (selected):**
+- Avant Garde (most challenging; high artistic vision required)
+- Colorist of the Year
+- Haircutting Artist of the Year
+- Barber of the Year
+- Editorial
+- Texture (specifically recognizing natural and textured hair work)
+- Master Hairstylist of the Year
+
+**Entry process:**
+1. Read all category-specific guidelines carefully — each category has specific image requirements (number of photos, resolution, model requirements)
+2. Set your own personal deadline 2 weeks before actual submission to allow for photography reshoot if needed
+3. Team selection is critical: photographer who understands beauty/hair competition; makeup artist who can execute your vision precisely; model(s) whose hair can support your technical and creative vision
+4. Practice your look repeatedly before the shoot day — the ability to replicate a complex style under time pressure separates competition stylists from occasional editorial workers
+5. Submit with professional photography only — competition judges evaluate the craft, but photography quality significantly affects perception of the work
+
+**Charlie Price's winning insight (5-time NAHA winner):** "The biggest thing I see from entries that don't make it is they try to do too much. Pick one strong idea and execute it with total precision rather than doing five complicated things with varying quality."
+
+**The preparation value beyond competition:** Even stylists who never win NAHA consistently report that the preparation process — creating a competition-quality collection, working with a team, achieving professional photography — advances their technical level more than months of regular salon work. The forced precision and creative vision required for NAHA quality raises the ceiling of what a stylist believes is possible.
+
+---
+
+## TIER 5 EXPANDED: Community Learning and Peer Education
+
+---
+
+### 22. Reddit: r/hairstylist and r/Hair
+
+**Platform:** reddit.com  
+**Best for:** Real-world professional opinions, formula troubleshooting, career advice from working stylists
+
+Reddit's hairstylist communities provide unfiltered professional opinions in ways that manufacturer-sponsored publications and platforms cannot. Common high-value thread types:
+
+- **Formula crowdsourcing:** "Client with box dye history, natural level 5, wants level 8 ash blonde — what would you do?" threads draw responses from dozens of working professionals with real-world experience
+- **Client situation advice:** "Client came in with green hair from a bad toner — here's what I did / what would you have done?" — community learning from real mistakes
+- **Business reality discussions:** "Is booth rental at $X/week realistic in my market?" and "When did you feel ready to go independent?" threads provide honest income reality checks that manufacturer education never provides
+- **Career path discussions:** Newer stylists asking about school quality, certification value, and career progression receive responses from stylists at various stages
+
+**Quality caveat:** Reddit's upvote system means the highest-rated responses are generally correct, but always corroborate technical advice with manufacturer guidelines or a trusted educator before implementing with clients.
+
+---
+
+### 23. Salon Geek (salongeek.com)
+
+**Platform:** salongeek.com  
+**Best for:** UK-focused professional community; candid manufacturer program reviews; long-form technical debates
+
+Salon Geek is the UK equivalent of BehindtheChair's community forum, with particularly deep threads on manufacturer education programs from a candid, unsponsored perspective. The Wella courses thread, for example, contains direct student feedback on specific training experiences that helps prospective students understand the reality vs. the marketing. Technical debates on topics like "when does hair need a protein treatment vs. moisture treatment?" can run to hundreds of posts and represent genuine professional knowledge.
+
+---
+
+## The Education Investment Framework
+
+The key question every stylist must ask about any education investment: **Does this build a skill that generates more revenue than it costs?**
+
+| Education Type | Cost Range | Revenue Impact | Timeline |
+|----------------|-----------|----------------|----------|
+| Manufacturer programs (Wella, Redken) | $200–$2,000 | High — enables new services and credential premium | 6–12 months to see full ROI |
+| Independent educator classes (1 day) | $300–$800 | Medium — specific technique refinement | Immediate application but slower ROI |
+| Vidal Sassoon Academy | $1,500–$5,000+ | High for cutting specialists | Long-term premium positioning |
+| NAHA competition prep | $500–$3,000 (team, photography) | High — portfolio-building and industry recognition | 1–2 years to full brand impact |
+| Online courses (Udemy) | $15–$100 | Low to medium — educational supplement | Immediate but requires hands-on practice to apply |
+| Business coaching (Thriving Stylist) | $1,000–$5,000 | Very High — directly increases income and client retention | 3–6 months to measurable revenue increase |
+
+**The key insight from top earners:** Business education has the highest ROI of any educational investment for established stylists with solid technical skills. A stylist who already does excellent work but is not fully booked will see far more income growth from a business/marketing coaching investment than from another technique class.

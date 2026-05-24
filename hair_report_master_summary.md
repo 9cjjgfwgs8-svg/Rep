@@ -205,3 +205,140 @@ The industry's most celebrated stylists — Sam Villa, Guy Tang, Sam McKnight, t
 | Year 2–3 | Advanced color specialization + NAHA entry | Specialization + industry recognition |
 | Year 3–5 | Color Expert Program + Business coaching | Premium pricing justification |
 | Year 5+ | Platform artist pursuit + teaching | Industry authority + income elevation |
+
+---
+
+## Extended Research Findings: Key New Insights
+
+*This section summarizes the major new findings from an extended deep-research phase covering hundreds of sources, including manufacturer guides, professional forums, Reddit communities, editorial stylist interviews, and course content.*
+
+---
+
+### Cutting: New Key Insights
+
+**The Vidal Sassoon "five-point cut" is harder than any other hairstyle.** Sassoon himself called it "pure geometry" and his finest work. Two points swing toward the face; three points hug the nape — all blunt, all structural, all self-styling. This is the technical pinnacle of precision cutting philosophy.
+
+**Fixed vs. moving guide systems are not interchangeable.** Fixed guides produce geometric, defined results; moving guides produce graduated, organic transitions. Knowing which to use — and when to switch within the same haircut — is the mark of advanced training.
+
+**Sam Villa's Triangular Pinch and Diamond Section techniques** are specific advanced overdirection applications that concentrate weight at a single focal point or create directional crown flow. These are named techniques worth learning and practicing deliberately.
+
+**The Wolf Cut, Butterfly Cut, and Shag** are not interchangeable trend names. Each has a specific cutting architecture:
+- Wolf cut = shag structure + mullet perimeter silhouette
+- Butterfly cut = short top layers that flip upward ("wings") over long, sweeping perimeter
+- Shag = aggressive internal layers throughout with curtain bangs; more even perimeter than wolf
+
+**The DevaCut principle is the single most important paradigm shift in curly hair cutting:** hair should be cut dry, in its natural state, as it is actually worn. The spring factor in curly hair means wet-cutting removes dramatically more length than intended.
+
+**Type 4C hair shrinks 50–75%** — communicating this to clients and confirming which length (stretched vs. natural) they're approving is a non-negotiable professional protocol.
+
+**Razor on curly/coily hair destroys curl pattern.** The razor is for straight and wavy hair only. This is a fundamental rule that many stylists learn only after making a catastrophic mistake.
+
+**Japanese cutting culture** produces some of the world's most precise work through the "Hazushi" freehand technique, dry cutting preference, and obsessive attention to millimeter-level precision in layer distribution.
+
+**Anh Co Tran's "Lived-in Hair" and Curated Cutting** philosophy represents the most influential cutting movement of the 2020s. His vertical undercut and dry-cut approach are distinct, teachable techniques — not just an aesthetic preference.
+
+---
+
+### Color: New Key Insights
+
+**Redken Shades EQ must be applied to DRY hair.** This is one of the most commonly violated application rules, and applying it to wet hair produces significantly weaker tonal results. The processing solution is a 2% peroxide formulation — not standard developer — and cannot be substituted.
+
+**K18 and Olaplex repair DIFFERENT types of damage** and are not redundant. Olaplex reforms disulfide bonds; K18 repairs broken polypeptide chains (keratin chains). Using both addresses the full spectrum of chemical damage. K18 processes in only 4 minutes; it is the fastest professional repair treatment.
+
+**BLONDME's built-in bonding technology** eliminates the need to add a separate bond builder. The Swell-Control Technology in BLONDME Premium Lightener 9+ controls cuticle swelling during processing — a genuine structural advancement over standard bleach.
+
+**Teasylights produce maximum-lift, minimum-maintenance results** by combining the diffused, natural-looking start of backcombing with the lift power of foil. This is the technique to recommend for resistant dark hair clients who want natural-looking balayage without the limitations of open-air processing.
+
+**Gray blending (not full coverage) is the fastest-growing color service category.** Clients are increasingly choosing to blend gray rather than cover it — extending appointment intervals to 8–12 weeks while achieving a more modern aesthetic. Demi-permanent color (70–80% coverage) creates softened, dimensional results that look like expensive salon color.
+
+**Pre-softening resistant gray** with target color at 10 volume for 20 minutes before the main service (without rinsing) is the most reliable technique for overcoming cuticle resistance in gray hair.
+
+**Hair porosity is the most underused diagnostic variable in color services.** High-porosity hair can absorb a 20-minute toner in 3–5 minutes; failing to account for this causes over-toned, muddy results. The spray test (30 seconds) is all that's needed to diagnose porosity before every color service.
+
+**Zone toning is the professional standard, not a luxury.** Zone 1 (root) needs different treatment than Zone 2 (mid) and Zone 3 (ends/face frame). Each zone has different porosity, different underlying tone, and different visual priority.
+
+**Shadow root vs. root smudge are distinct services:**
+- Root smudge = slightly lighter than natural base; softens the regrowth line
+- Shadow root = deliberately darker than the highlights; creates fashion-forward depth contrast
+
+---
+
+### Styling: New Key Insights
+
+**Japanese straightening permanently restructures disulfide bonds** — not just the cuticle surface. The 72-hour "no-bend" restriction after the service is because the bonds are reforming in the new straight position. Any crease during this period becomes a permanent crease.
+
+**Brazilian Blowout does NOT change the hair's internal structure** — it coats the cuticle with a keratin film. This is why it is not permanent (2–4 months) and why the client's natural texture gradually returns.
+
+**The gel cast in curly hair styling is protective packaging, not the final product.** The "crunchy" gel film must be scrunched out after the hair is 100% cool to reveal soft, defined curls beneath. Scrunching before complete cooling breaks curl groupings and causes frizz.
+
+**Plopping for curly hair** replaces towel-drying friction. A microfiber towel or cotton t-shirt wrapped around the head (without rubbing) removes excess water while preserving curl grouping. It is standard protocol in curly hair care and should be taught to every curly hair client.
+
+**Heat protectants must be DRY before flat iron application.** Wet heat protectant on a hot flat iron creates steam damage — worse than applying no protectant at all. Apply, rough-dry, then iron.
+
+**Sam McKnight's session styling philosophy:** Heavy product creates hair that moves poorly on camera. The most professional editorial hair looks require restraint in product use, a strong structural foundation (prep work), and the ability to create complex-looking styles in 15–20 minutes under set conditions.
+
+---
+
+### Business: New Key Insights
+
+**GlossGenius is the fastest-setup scheduling platform for solo stylists** — under 10 minutes to a functional professional booking system. Vagaro offers more features for growing businesses. Booksy's consumer marketplace provides client discovery. Boulevard's Precision Scheduling AI is optimal for multi-stylist luxury salons.
+
+**Booth rent should not exceed 30–40% of gross income.** This is the industry financial guideline. Above this threshold, the stylist's take-home after product, insurance, and other costs becomes economically unsustainable.
+
+**Self-employed stylists have over 30 legitimate tax deductions** that dramatically reduce taxable income: all professional tools and products, booth or suite rent, education, licensing fees, mileage, business-use percentage of phone/internet, professional liability insurance, and health insurance premiums are all deductible.
+
+**65% of hairstylists have experienced anxiety, burnout, or depression** (L'Oréal Professionnel survey, 2023). The profession's unique combination of emotional labor, physical demands, financial unpredictability, and isolation creates specific burnout risk factors. Boundary setting, physical ergonomics investment, and peer community support are evidence-backed prevention strategies.
+
+**Instagram posts and Reels are now indexed by Google.** A consistent posting strategy functions as both social media marketing AND local SEO. "Balayage near me" searches can surface your Reels content before your website.
+
+**A Google Business Profile with 50+ reviews** captures the highest-intent local searches ("hairstylist near me," "balayage near [city]") and should be actively maintained alongside social media.
+
+**Posting frequency benchmarks:** 3 posts/week → 10–20 new client inquiries/month; daily posting → 25–45 new inquiries/month. Consistency outperforms occasional viral content for sustainable book-building.
+
+---
+
+### Advanced Specializations: New Key Insights
+
+**Traction alopecia is reversible in early stages but becomes permanent** if chronic tension is applied to the same follicle zones over years. Knotless braids significantly reduce traction risk because there is no root knot creating immediate tension at installation. Stylists have an ethical obligation to educate protective style clients about tension limits.
+
+**Locs require a starter method that matches the desired end-loc shape.** Comb coils create rounder, more uniform locs. Two-strand twists create thicker, more textured locs. Interlocking creates the most durable root hold. The choice of starter method affects the appearance of mature locs 2+ years later.
+
+**The scalp microbiome is now understood as a complex ecosystem.** Dandruff and seborrheic dermatitis are driven by Malassezia fungal overgrowth — not primarily by dryness or poor hygiene. Zinc pyrithione, selenium sulfide, and ketoconazole shampoos target the underlying microbial cause.
+
+**Trichology recognition saves clients from delayed diagnosis.** Stylists are often the first to notice alopecia areata (circular smooth bald patches), frontal fibrosing alopecia (pale, receding hairline band), or severe telogen effluvium (dramatic diffuse shedding). Having the language and protocol to refer clients appropriately is a genuine professional skill.
+
+**HD lace wigs require knot bleaching for the hairline illusion to work on any skin tone.** Unbleached knots are visible as dark dots against the lace — regardless of how thin the lace is. Knot bleaching with a diluted lightener formula (not full-strength) is the non-negotiable step between purchasing a wig and installing it professionally.
+
+**Men's grooming generates higher visit frequency than women's services** — every 3–4 weeks vs. every 6–10 weeks — making a masculine-grooming specialty up to 2–3x more profitable per client per year. The global men's grooming market exceeds $115 billion as of 2025.
+
+**Scalp analysis services (trichoscope-based)** are a standalone revenue category with strong perceived value. Clients pay $50–150 for a professional scalp analysis that uses magnifying technology to project the scalp surface. The service positions the stylist as a scalp health expert and drives retail sales.
+
+---
+
+### New Files Added
+
+**`hair_report_advanced_specializations.md`** — Comprehensive guide to:
+- Natural hair care (LOC/LCO methods, wash day protocols, protective styling)
+- Locs (starter methods, maintenance techniques, retwisting schedule, common problems)
+- Hair extensions (all six major methods with technical comparison)
+- Wig customization (knot bleaching, lace cutting, hairline customization, installation)
+- Trichology basics (hair growth cycle, alopecia types recognition, scalp conditions)
+- Gray hair science and full coverage options
+- Men's advanced grooming (fade mastery, beard work, men's color)
+- Textured hair cutting (dry assessment, curl-by-curl method, mixed texture handling)
+- Scalp services as a revenue category
+
+**`hair_report_secret_formulas_and_recipes.md`** — Actionable professional reference containing:
+- Redken Shades EQ formulas by level (Level 7 through 10, multiple desired results each)
+- Wella Color Touch shadow root and gloss formulas
+- Wella Koleston Perfect formulas with numbering system explained
+- Schwarzkopf BLONDME developer guide and toning formulas
+- Color correction formulas (orange, yellow, mixed brassiness)
+- Pre-pigmentation/filler formulas by target level
+- Bleach mixing guide including bleach bath recipe
+- Bond builder protocols (Olaplex, K18, Wellaplex — specific quantities)
+- In-salon treatment recipes (maximum hydration, brassiness removal, glossing-only service)
+- Product stack recommendations (blowout, vivid curls, volume for fine hair, natural hair)
+- Vivid color mixing ratios (Pravana, Kenra)
+- Home care protocol frameworks for bleached, natural, and scalp-health clients
+- Professional product brand guide organized by hair concern
